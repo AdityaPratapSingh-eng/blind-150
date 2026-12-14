@@ -1,7 +1,7 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        map<char, int>mp;
+       vector<int>mp(256, 0);
          int ans=0;
         int i=0;
         for(int j=0; j<s.size(); j++){
